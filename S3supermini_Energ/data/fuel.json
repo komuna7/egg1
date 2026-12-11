@@ -1,4 +1,4 @@
-{"updated":"2026-12-11T13:52:23+00:00","stations":[{"b":"Viada","a":"Zemnieku iela 58, Liepāja","lat":56.52146,"lon":21.02705,"p":{"95":1.547,"98":1.722,"dd":1.747}},
+{"updated":"2026-12-11T15:47:46+00:00","stations":[{"b":"Viada","a":"Zemnieku iela 58, Liepāja","lat":56.52146,"lon":21.02705,"p":{"95":1.547,"98":1.722,"dd":1.747}},
 {"b":"Viada","a":"Valdeķu iela 34, Rīga","lat":56.91027,"lon":24.09617,"p":{"95":1.547,"98":1.722,"dd":1.747,"lpg":1.117}},
 {"b":"Viada","a":"Salaspils iela 4a, Rīga","lat":56.92265,"lon":24.17984,"p":{"95":1.547,"98":1.722,"dd":1.747}},
 {"b":"Viada","a":"Kārļa Ulmaņa gatve 67, Rīga","lat":56.92728,"lon":24.0497,"p":{"95":1.547,"98":1.722,"dd":1.747}},
@@ -7,14 +7,10 @@
 {"b":"Viada","a":"Dārzciema iela 62, Rīga","lat":56.93884,"lon":24.18143,"p":{"dd":1.864}},
 {"b":"Viada","a":"Valgales iela 1, Rīga","lat":56.93914,"lon":24.00159,"p":{"95":1.547,"98":1.722,"dd":1.747}},
 {"b":"Viada","a":"Dārzciema iela 69, Rīga","lat":56.94013,"lon":24.18299,"p":{"dd":1.864}},
-{"b":"Circle K","a":"Augusta Deglava iela 164C","lat":56.94281,"lon":24.22963,"p":{"lpg":1.1}},
-{"b":"Circle K","a":"Kurbada iela 8","lat":56.94762,"lon":24.13672,"p":{"dd":1.824}},
+{"b":"Circle K","a":"Kurbada iela 8","lat":56.94762,"lon":24.13672,"p":{"95":1.534,"98":1.604,"dd":1.744}},
 {"b":"Circle K","a":"Eksporta iela 1C","lat":56.95556,"lon":24.09739,"p":{"dd":2.59}},
 {"b":"Viada","a":"Vecā Biķernieku iela 1, Rīga","lat":56.95836,"lon":24.23926,"p":{"95":1.547,"98":1.722,"dd":1.747}},
-{"b":"Circle K","a":"Dzirciema iela 40","lat":56.95851,"lon":24.05261,"p":{"95":1.594,"98":1.664}},
-{"b":"Circle K","a":"Anniņmuižas bulvāris 25a","lat":56.9596,"lon":24.01827,"p":{"95":1.594,"98":1.664}},
 {"b":"Circle K","a":"Dubultu prospekts 42A","lat":56.96674,"lon":23.76309,"p":{"dd":2.59}},
 {"b":"Circle K","a":"Krišjāņa Valdemāra iela 104","lat":56.97112,"lon":24.13439,"p":{"dd":2.59}},
-{"b":"Circle K","a":"Brīvības gatve 203","lat":56.97404,"lon":24.16813,"p":{"dd":1.824}},
-{"b":"Virši","a":"Brīvības gatve 297, Rīga, LV-1006","lat":56.98144,"lon":24.19245,"p":{"dd":1.834,"95":1.709,"98":1.769}},
-{"b":"Circle K","a":"Tvaika iela 2A","lat":56.99345,"lon":24.12222,"p":{"dd":1.824}}]}
+{"b":"Circle K","a":"Brivibas gatve 203","lat":56.97404,"lon":24.16813,"p":{"95":1.534,"98":1.604,"dd":1.744}},
+{"b":"Virši","a":"Brīvības gatve 297, Rīga, LV-1006","lat":56.98144,"lon":24.19245,"p":{"dd":1.834,"95":1.709,"98":1.769}}]}
